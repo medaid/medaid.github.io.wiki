@@ -1,1 +1,1 @@
-![](http://medaid.xyz/images/favicon.png =250x)
+<img src="http://medaid.xyz/images/favicon.png" width="48">
