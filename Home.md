@@ -1,1 +1,1 @@
-<img style="display:block;margin-left:auto;margin-right:auto;" src="http://medaid.xyz/images/favicon.png" width="50">
+<img style="margin-left:40px;" src="http://medaid.xyz/images/favicon.png" width="50">
