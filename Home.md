@@ -8,4 +8,9 @@
 
 ***
 
-Contents:
+**Contents:**
+
+Creating a Bootable USB
+* Mac OS X
+* Windows
+* Linux
